@@ -1,4 +1,4 @@
-rivacy policy for 'AutismTest' app
+Privacy policy for 'AutismTest' app
 This app uses only data you provide (i.e., what you enter into this app), and allows you to send this data by email to your friend.
 
 Polityka prywatności aplikacji 'Test autyzmu'
